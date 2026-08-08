@@ -14,7 +14,7 @@ Here are some examples of the pose estimation and generation pipeline in action:
 
 Here is a demo video showing the generated results:
 
-<video src="assets/demo_video.mp4" controls="controls" style="max-width: 100%;"></video>
+![Demo Video](assets/demo_video.mp4)
 
 ## What This Project Does
 
