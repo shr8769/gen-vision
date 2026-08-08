@@ -2,6 +2,18 @@
 
 GenVision is a modular pose-to-video pipeline that turns recorded human motion into generated animation frames and a final composed video. The project combines computer vision, pose estimation, background removal, image composition, and diffusion-based generation.
 
+## Example Outputs
+
+Here are some examples of the pose estimation and generation pipeline in action:
+
+| Original Pose | Pose Map (OpenPose) |
+|:---:|:---:|
+| ![Original Pose](assets/original_pose.jpg) | ![Pose Map](assets/pose_map.jpg) |
+
+| Generated Character 1 | Generated Character 2 | Generated Character 3 |
+|:---:|:---:|:---:|
+| ![Character 1](assets/character_1.jpg) | ![Character 2](assets/character_2.jpg) | ![Character 3](assets/character_3.jpg) |
+
 ## What This Project Does
 
 The main pipeline in this repository does the following:
