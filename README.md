@@ -14,7 +14,7 @@ Here are some examples of the pose estimation and generation pipeline in action:
 
 Here is a demo video showing the generated results:
 
-https://github.com/shr8769/gen-vision/raw/main/assets/demo_video.mp4
+<video src="assets/demo_video.mp4" controls="controls" style="max-width: 100%;"></video>
 
 ## What This Project Does
 
